@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jiahui Wang’s personal notebook on computer networks and distributed systems.">
+  <meta name="theme-color" content="#f6f3eb">
+  <title>Jiahui Wang — Computing notebook</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead wrap">
+    <a class="signature" href="./" aria-label="Jiahui Wang, home">Jiahui Wang<span aria-hidden="true">.</span></a>
+    <nav aria-label="Main navigation"><a href="#notes">Field notes</a><a href="https://github.com/JiahuiWangWang">GitHub <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="intro" aria-labelledby="name">
+      <div class="intro-copy">
+        <p class="eyebrow">Personal notebook</p>
+        <h1 id="name">Jiahui<br>Wang<span>.</span></h1>
+        <p class="lead">I study computer networks and distributed systems. I’m interested in what happens between sending a message and seeing it arrive.</p>
+        <a class="notes-link" href="#notes">Explore my notes <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure>
+        <img src="./assets/shanghai-at-night.jpg" width="1280" height="851" fetchpriority="high" alt="Shanghai at night from orbit, with amber street grids beside a dark coastline">
+        <figcaption><span>Shanghai at night, 2012</span><a href="https://images.nasa.gov/details/iss030e188071">NASA / Expedition 30 ↗</a></figcaption>
+      </figure>
+    </section>
+    <section class="notes" id="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">Field notes<span>.</span></h2>
+      <div class="entries">
+        <details><summary><span class="topic">Networking</span><span class="entry-title">What does a browser wait for?</span></summary>
+          <p>When I open a page, I can follow the request in my browser’s Network panel. Finding the server, connecting to it, and waiting for its first byte are separate parts of the visit. On a second visit, a cached image may already be on my computer.</p>
+        </details>
+        <details><summary><span class="topic">Distributed computing</span><span class="entry-title">How does work get shared?</span></summary>
+          <p>Splitting a job across workers is only the beginning. The workers may still have to exchange data before they can finish. I like to start with a small example I can check by hand, then see what changes when it grows.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>Jiahui Wang</span><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>
