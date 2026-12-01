@@ -3,42 +3,103 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Jiahui Wang’s personal notebook on computer networks and distributed systems.">
-  <meta name="theme-color" content="#f6f3eb">
-  <title>Jiahui Wang — Computing notebook</title>
-  <link rel="stylesheet" href="./style.css">
+  <meta name="theme-color" content="#e8e7e9">
+  <meta name="description" content="Jiahui Wang, a student at Xi’an Jiaotong-Liverpool University. A networking project, a view of campus and a few personal interests.">
+  <title>Jiahui Wang · Personal homepage</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="visit.js"></script>
+  <script defer src="assets/gsap.min.js"></script>
+  <script defer src="motion.js"></script>
+  <script defer src="life-photos.js"></script>
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead wrap">
-    <a class="signature" href="./" aria-label="Jiahui Wang, home">Jiahui Wang<span aria-hidden="true">.</span></a>
-    <nav aria-label="Main navigation"><a href="#notes">Field notes</a><a href="https://github.com/JiahuiWangWang">GitHub <span aria-hidden="true">↗</span></a></nav>
-  </header>
-  <main id="main" class="wrap">
-    <section class="intro" aria-labelledby="name">
+  <header class="site-header"><div class="nav-inner wrap">
+    <a class="initials" href="#top" aria-label="Jiahui Wang, home">jw<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#profile">Profile</a><a href="#project">Project</a><a href="#interests">Interests</a>
+      <a href="https://github.com/JiahuiWangWang">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div></header>
+
+  <main id="main">
+    <section id="profile" class="intro wrap" aria-labelledby="name">
       <div class="intro-copy">
-        <p class="eyebrow">Personal notebook</p>
-        <h1 id="name">Jiahui<br>Wang<span>.</span></h1>
-        <p class="lead">I study computer networks and distributed systems. I’m interested in what happens between sending a message and seeing it arrive.</p>
-        <a class="notes-link" href="#notes">Explore my notes <span aria-hidden="true">↓</span></a>
+        <h1 id="name" aria-label="Jiahui Wang"><span class="name-line" data-wave>Jiahui</span> <span class="name-line" data-wave>Wang<span class="name-stop">.</span></span></h1>
+        <p class="bio">I’m a student at Xi’an Jiaotong-Liverpool University. I’m currently studying what happens between typing a web address and seeing the page.</p>
+        <a class="project-link" href="#project">Explore my project <span aria-hidden="true">↓</span></a>
       </div>
-      <figure>
-        <img src="./assets/shanghai-at-night.jpg" width="1280" height="851" fetchpriority="high" alt="Shanghai at night from orbit, with amber street grids beside a dark coastline">
-        <figcaption><span>Shanghai at night, 2012</span><a href="https://images.nasa.gov/details/iss030e188071">NASA / Expedition 30 ↗</a></figcaption>
+      <figure class="campus">
+        <div class="photo-stage">
+          <img class="photo-print" src="assets/campus.webp" width="1280" height="960" alt="The layered façades of XJTLU’s Central Building rise above the trees under a clouded sky.">
+          <div class="photo-colour" aria-hidden="true"><img src="assets/campus-colour.webp" width="1280" height="960" alt=""></div>
+          <span class="lens-ring" aria-hidden="true"></span>
+        </div>
+        <figcaption><span>Central Building, XJTLU</span><button id="photo-toggle" type="button" hidden aria-pressed="false"><span aria-hidden="true" class="colour-dot"></span>Original colour</button></figcaption>
       </figure>
     </section>
-    <section class="notes" id="notes" aria-labelledby="notes-title">
-      <h2 id="notes-title">Field notes<span>.</span></h2>
-      <div class="entries">
-        <details><summary><span class="topic">Networking</span><span class="entry-title">What does a browser wait for?</span></summary>
-          <p>When I open a page, I can follow the request in my browser’s Network panel. Finding the server, connecting to it, and waiting for its first byte are separate parts of the visit. On a second visit, a cached image may already be on my computer.</p>
-        </details>
-        <details><summary><span class="topic">Distributed computing</span><span class="entry-title">How does work get shared?</span></summary>
-          <p>Splitting a job across workers is only the beginning. The workers may still have to exchange data before they can finish. I like to start with a small example I can check by hand, then see what changes when it grows.</p>
-        </details>
+
+    <section class="project-band" id="project" aria-labelledby="project-title">
+      <div class="wrap work">
+        <div class="project-copy">
+          <p class="section-label">Networking project</p>
+          <h2 id="project-title" data-wave>How did this page reach you?</h2>
+          <p>I published my personal website on GitHub Pages for my networking course. Open the visit details to see what your browser recorded when it loaded this page.</p>
+        </div>
+        <article class="reader" aria-labelledby="reader-title">
+          <div class="reader-head"><span class="mark" aria-hidden="true">↳</span><h3 id="reader-title">This visit</h3></div>
+          <div class="route"><span>Page source</span><strong id="source">Current document</strong></div>
+          <details id="visit-details">
+            <summary><span class="closed-label">Show visit details</span><span class="open-label">Hide visit details</span><span class="sign" aria-hidden="true"></span></summary>
+            <div class="details-body">
+              <dl>
+                <div><dt>How you opened this page</dt><dd id="scheme">Unavailable</dd></div>
+                <div><dt>How it was delivered</dt><dd id="protocol">Unavailable</dd></div>
+                <div><dt>Page structure ready</dt><dd id="elapsed">Unavailable</dd></div>
+              </dl>
+              <p id="timing-note">This timer includes reading the HTML and finishing the scripts that run when the page structure is ready. Images may still be loading.</p>
+            </div>
+          </details>
+          <noscript><p class="script-note">Enable JavaScript to read this visit’s browser measurements.</p></noscript>
+        </article>
+      </div>
+    </section>
+
+    <section class="interests wrap" id="interests" aria-labelledby="interests-title">
+      <div class="interests-layout">
+        <h2 id="interests-title" data-wave>A few things I like</h2>
+        <div class="interests-copy">
+          <p>I play badminton and tennis, and I love to swim. I also like going out with a camera.</p>
+          <p>Music is another part of my week. I listen to Taylor Swift, play the piano and dance.</p>
+        </div>
+        <div class="life-gallery">
+          <div class="life-photos" role="group" aria-label="Personal photos">
+            <a href="assets/life/large/badminton.webp" aria-expanded="false" aria-controls="life-viewer"><img src="assets/life/badminton.webp" width="288" height="384" alt="A badminton racket held over an indoor court"></a>
+            <a href="assets/life/large/baseball-glove.webp" aria-expanded="false" aria-controls="life-viewer"><img src="assets/life/baseball-glove.webp" width="288" height="384" alt="A yellow baseball glove on a sunny sports field"></a>
+            <a href="assets/life/large/art-gallery.webp" aria-expanded="false" aria-controls="life-viewer"><img src="assets/life/art-gallery.webp" width="288" height="384" alt="A visitor looking at a painting in a gallery"></a>
+            <a href="assets/life/large/bookshop.webp" aria-expanded="false" aria-controls="life-viewer"><img src="assets/life/bookshop.webp" width="288" height="384" alt="A book about Taylor Swift held in front of a bookshop display"></a>
+            <a href="assets/life/large/pool.webp" aria-expanded="false" aria-controls="life-viewer"><img src="assets/life/pool.webp" width="384" height="288" alt="A blue-lit swimming pool seen through a gym window"></a>
+          </div>
+        </div>
+      </div>
+      <div class="viewer-tools" id="life-viewer" role="group" aria-label="Photo controls" hidden>
+        <button type="button" data-step="-1" aria-label="Previous photo">←</button>
+        <span class="viewer-count" aria-live="polite"></span>
+        <button type="button" data-step="1" aria-label="Next photo">→</button>
+        <button type="button" class="viewer-close">Close</button>
       </div>
     </section>
   </main>
-  <footer class="wrap"><span>Jiahui Wang</span><a href="#main">Back to top ↑</a></footer>
+
+  <footer class="wrap footer">
+    <span class="owner">Jiahui Wang</span>
+    <details class="photo-credit" id="photo-credit">
+      <summary>Photo credit</summary>
+      <p>Central Building of XJTLU, by <a href="https://commons.wikimedia.org/wiki/File:Central_Building_of_XJTLU.jpg">SCJiang</a>. Cropped and tinted for this page. Original and adaptation under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+    </details>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
 </body>
 </html>
